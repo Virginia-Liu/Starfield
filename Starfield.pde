@@ -40,12 +40,13 @@ class Particle{
     ellipse((float)x, (float)y, 5, 5);}
 }
 
-class OddBallParticle extends Particle{
+class OddballParticle extends Particle 
+{
   OddballParticle(){
     super();}
     void show(){
       fill(255,0,255);
-      stroke(259);
+      stroke(255);
       strokeWeight(2);
       ellipse((float)x, (float)y, 15, 15);
     }
